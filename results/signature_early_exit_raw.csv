@@ -1,0 +1,73 @@
+dataset,records,queries,run,binary,method,tau,us_per_query,dp_per_query,nodes_per_query,entries_scanned,pruned_by_sig,results_per_query,pages,mismatch_queries
+synthetic_words,370105,100,1,before,Bed-tree,1,2519.37,14271.2,214.7,35965.2,0,1.15,2126,0
+synthetic_words,370105,100,1,before,Bed+-tree before,1,1832.36,1.57,550.95,22768.6,17189.2,1.15,8647,0
+synthetic_words,370105,100,1,before,Bed-tree,2,11125.9,71255,775.08,133816,0,3.66,2126,0
+synthetic_words,370105,100,1,before,Bed+-tree before,2,8398.95,97.92,2534.6,107643,93214.6,3.66,8647,0
+synthetic_words,370105,100,1,before,Bed-tree,3,25291.3,131912,1312.86,227868,0,32.84,2126,0
+synthetic_words,370105,100,1,before,Bed+-tree before,3,16481.5,2566.42,4754.54,202903,183387,32.84,8647,0
+synthetic_words,370105,100,1,after,Bed-tree,1,4388.05,14271.2,214.7,35965.2,0,1.15,2126,0
+synthetic_words,370105,100,1,after,Bed+-tree after,1,1695.8,1.57,550.95,22768.6,17189.2,1.15,8647,0
+synthetic_words,370105,100,1,after,Bed-tree,2,14067.8,71255,775.08,133816,0,3.66,2126,0
+synthetic_words,370105,100,1,after,Bed+-tree after,2,6170.58,97.92,2534.6,107643,93214.6,3.66,8647,0
+synthetic_words,370105,100,1,after,Bed-tree,3,27695.2,131912,1312.86,227868,0,32.84,2126,0
+synthetic_words,370105,100,1,after,Bed+-tree after,3,13171.3,2566.42,4754.54,202903,183387,32.84,8647,0
+synthetic_words,370105,100,2,before,Bed-tree,1,2727.28,14271.2,214.7,35965.2,0,1.15,2126,0
+synthetic_words,370105,100,2,before,Bed+-tree before,1,1926.1,1.57,550.95,22768.6,17189.2,1.15,8647,0
+synthetic_words,370105,100,2,before,Bed-tree,2,12619.8,71255,775.08,133816,0,3.66,2126,0
+synthetic_words,370105,100,2,before,Bed+-tree before,2,8556.66,97.92,2534.6,107643,93214.6,3.66,8647,0
+synthetic_words,370105,100,2,before,Bed-tree,3,27160.9,131912,1312.86,227868,0,32.84,2126,0
+synthetic_words,370105,100,2,before,Bed+-tree before,3,17181.7,2566.42,4754.54,202903,183387,32.84,8647,0
+synthetic_words,370105,100,2,after,Bed-tree,1,2949.35,14271.2,214.7,35965.2,0,1.15,2126,0
+synthetic_words,370105,100,2,after,Bed+-tree after,1,1335.98,1.57,550.95,22768.6,17189.2,1.15,8647,0
+synthetic_words,370105,100,2,after,Bed-tree,2,14872.8,71255,775.08,133816,0,3.66,2126,0
+synthetic_words,370105,100,2,after,Bed+-tree after,2,6404.2,97.92,2534.6,107643,93214.6,3.66,8647,0
+synthetic_words,370105,100,2,after,Bed-tree,3,28302,131912,1312.86,227868,0,32.84,2126,0
+synthetic_words,370105,100,2,after,Bed+-tree after,3,13444.5,2566.42,4754.54,202903,183387,32.84,8647,0
+synthetic_words,370105,100,3,before,Bed-tree,1,2542.61,14271.2,214.7,35965.2,0,1.15,2126,0
+synthetic_words,370105,100,3,before,Bed+-tree before,1,1932.01,1.57,550.95,22768.6,17189.2,1.15,8647,0
+synthetic_words,370105,100,3,before,Bed-tree,2,11377.9,71255,775.08,133816,0,3.66,2126,0
+synthetic_words,370105,100,3,before,Bed+-tree before,2,8292.98,97.92,2534.6,107643,93214.6,3.66,8647,0
+synthetic_words,370105,100,3,before,Bed-tree,3,26916.6,131912,1312.86,227868,0,32.84,2126,0
+synthetic_words,370105,100,3,before,Bed+-tree before,3,16490.2,2566.42,4754.54,202903,183387,32.84,8647,0
+synthetic_words,370105,100,3,after,Bed-tree,1,2782.36,14271.2,214.7,35965.2,0,1.15,2126,0
+synthetic_words,370105,100,3,after,Bed+-tree after,1,1290.75,1.57,550.95,22768.6,17189.2,1.15,8647,0
+synthetic_words,370105,100,3,after,Bed-tree,2,13890.3,71255,775.08,133816,0,3.66,2126,0
+synthetic_words,370105,100,3,after,Bed+-tree after,2,6288,97.92,2534.6,107643,93214.6,3.66,8647,0
+synthetic_words,370105,100,3,after,Bed-tree,3,30621.2,131912,1312.86,227868,0,32.84,2126,0
+synthetic_words,370105,100,3,after,Bed+-tree after,3,13495,2566.42,4754.54,202903,183387,32.84,8647,0
+dblp_authors_sample,100000,100,1,before,Bed-tree,1,935.095,4906.74,116.55,18786.2,0,1.01,603,0
+dblp_authors_sample,100000,100,1,before,Bed+-tree before,1,1138.07,1.04,263.88,10695.4,5849.38,1.01,2393,0
+dblp_authors_sample,100000,100,1,before,Bed-tree,2,4254.95,23181.8,320.54,52829.2,0,1.15,603,0
+dblp_authors_sample,100000,100,1,before,Bed+-tree before,2,3299.18,4.34,970.99,40305.4,29655.1,1.15,2393,0
+dblp_authors_sample,100000,100,1,before,Bed-tree,3,8627.3,45369.4,486.75,80586.2,0,2.47,603,0
+dblp_authors_sample,100000,100,1,before,Bed+-tree before,3,5597.99,148.87,1721.23,71792.4,61035,2.47,2393,0
+dblp_authors_sample,100000,100,1,after,Bed-tree,1,979.578,4906.74,116.55,18786.2,0,1.01,603,0
+dblp_authors_sample,100000,100,1,after,Bed+-tree after,1,515.266,1.04,263.88,10695.4,5849.38,1.01,2393,0
+dblp_authors_sample,100000,100,1,after,Bed-tree,2,3081.38,23181.8,320.54,52829.2,0,1.15,603,0
+dblp_authors_sample,100000,100,1,after,Bed+-tree after,2,2073.59,4.34,970.99,40305.4,29655.1,1.15,2393,0
+dblp_authors_sample,100000,100,1,after,Bed-tree,3,6682.51,45369.4,486.75,80586.2,0,2.47,603,0
+dblp_authors_sample,100000,100,1,after,Bed+-tree after,3,4221.14,148.87,1721.23,71792.4,61035,2.47,2393,0
+dblp_authors_sample,100000,100,2,before,Bed-tree,1,809.762,4906.74,116.55,18786.2,0,1.01,603,0
+dblp_authors_sample,100000,100,2,before,Bed+-tree before,1,783.546,1.04,263.88,10695.4,5849.38,1.01,2393,0
+dblp_authors_sample,100000,100,2,before,Bed-tree,2,3161.76,23181.8,320.54,52829.2,0,1.15,603,0
+dblp_authors_sample,100000,100,2,before,Bed+-tree before,2,2889.29,4.34,970.99,40305.4,29655.1,1.15,2393,0
+dblp_authors_sample,100000,100,2,before,Bed-tree,3,6045.16,45369.4,486.75,80586.2,0,2.47,603,0
+dblp_authors_sample,100000,100,2,before,Bed+-tree before,3,5864.39,148.87,1721.23,71792.4,61035,2.47,2393,0
+dblp_authors_sample,100000,100,2,after,Bed-tree,1,814.515,4906.74,116.55,18786.2,0,1.01,603,0
+dblp_authors_sample,100000,100,2,after,Bed+-tree after,1,539.611,1.04,263.88,10695.4,5849.38,1.01,2393,0
+dblp_authors_sample,100000,100,2,after,Bed-tree,2,3521.01,23181.8,320.54,52829.2,0,1.15,603,0
+dblp_authors_sample,100000,100,2,after,Bed+-tree after,2,2267.39,4.34,970.99,40305.4,29655.1,1.15,2393,0
+dblp_authors_sample,100000,100,2,after,Bed-tree,3,6353.51,45369.4,486.75,80586.2,0,2.47,603,0
+dblp_authors_sample,100000,100,2,after,Bed+-tree after,3,4332.07,148.87,1721.23,71792.4,61035,2.47,2393,0
+dblp_authors_sample,100000,100,3,before,Bed-tree,1,786.285,4906.74,116.55,18786.2,0,1.01,603,0
+dblp_authors_sample,100000,100,3,before,Bed+-tree before,1,831.502,1.04,263.88,10695.4,5849.38,1.01,2393,0
+dblp_authors_sample,100000,100,3,before,Bed-tree,2,3212.23,23181.8,320.54,52829.2,0,1.15,603,0
+dblp_authors_sample,100000,100,3,before,Bed+-tree before,2,2865.13,4.34,970.99,40305.4,29655.1,1.15,2393,0
+dblp_authors_sample,100000,100,3,before,Bed-tree,3,7987.35,45369.4,486.75,80586.2,0,2.47,603,0
+dblp_authors_sample,100000,100,3,before,Bed+-tree before,3,5743.71,148.87,1721.23,71792.4,61035,2.47,2393,0
+dblp_authors_sample,100000,100,3,after,Bed-tree,1,906.586,4906.74,116.55,18786.2,0,1.01,603,0
+dblp_authors_sample,100000,100,3,after,Bed+-tree after,1,562.032,1.04,263.88,10695.4,5849.38,1.01,2393,0
+dblp_authors_sample,100000,100,3,after,Bed-tree,2,3078.71,23181.8,320.54,52829.2,0,1.15,603,0
+dblp_authors_sample,100000,100,3,after,Bed+-tree after,2,2166.82,4.34,970.99,40305.4,29655.1,1.15,2393,0
+dblp_authors_sample,100000,100,3,after,Bed-tree,3,6511.98,45369.4,486.75,80586.2,0,2.47,603,0
+dblp_authors_sample,100000,100,3,after,Bed+-tree after,3,4396.68,148.87,1721.23,71792.4,61035,2.47,2393,0
