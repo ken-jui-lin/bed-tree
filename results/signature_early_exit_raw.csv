@@ -71,3 +71,111 @@ dblp_authors_sample,100000,100,3,after,Bed-tree,2,3078.71,23181.8,320.54,52829.2
 dblp_authors_sample,100000,100,3,after,Bed+-tree after,2,2166.82,4.34,970.99,40305.4,29655.1,1.15,2393,0
 dblp_authors_sample,100000,100,3,after,Bed-tree,3,6511.98,45369.4,486.75,80586.2,0,2.47,603,0
 dblp_authors_sample,100000,100,3,after,Bed+-tree after,3,4396.68,148.87,1721.23,71792.4,61035,2.47,2393,0
+imdb_movies_sample,100000,100,1,before,Bed-tree,1,1289.18,1928.49,90.14,11545.3,0,1.03,746,0
+imdb_movies_sample,100000,100,1,before,Bed+-tree before,1,1253.79,1.16,171.38,6517.2,2336.03,1.03,2512,0
+imdb_movies_sample,100000,100,1,before,Bed-tree,2,3046.41,8782.46,213.47,28182.7,0,1.34,746,0
+imdb_movies_sample,100000,100,1,before,Bed+-tree before,2,4201.41,14.91,522.86,20534,11681.6,1.34,2512,0
+imdb_movies_sample,100000,100,1,before,Bed-tree,3,7818.26,20405,369.75,49237.3,0,3.62,746,0
+imdb_movies_sample,100000,100,1,before,Bed+-tree before,3,6765.24,300,1030.27,40772,28789.1,3.62,2512,0
+imdb_movies_sample,100000,100,1,after,Bed-tree,1,1067.79,1928.49,90.14,11545.3,0,1.03,746,0
+imdb_movies_sample,100000,100,1,after,Bed+-tree after,1,700.457,1.16,171.38,6517.2,2336.03,1.03,2512,0
+imdb_movies_sample,100000,100,1,after,Bed-tree,2,2961.63,8782.46,213.47,28182.7,0,1.34,746,0
+imdb_movies_sample,100000,100,1,after,Bed+-tree after,2,2481.27,14.91,522.86,20534,11681.6,1.34,2512,0
+imdb_movies_sample,100000,100,1,after,Bed-tree,3,7640.88,20405,369.75,49237.3,0,3.62,746,0
+imdb_movies_sample,100000,100,1,after,Bed+-tree after,3,4754.67,300,1030.27,40772,28789.1,3.62,2512,0
+imdb_movies_sample,100000,100,2,before,Bed-tree,1,1580.25,1928.49,90.14,11545.3,0,1.03,746,0
+imdb_movies_sample,100000,100,2,before,Bed+-tree before,1,1168.62,1.16,171.38,6517.2,2336.03,1.03,2512,0
+imdb_movies_sample,100000,100,2,before,Bed-tree,2,3047.52,8782.46,213.47,28182.7,0,1.34,746,0
+imdb_movies_sample,100000,100,2,before,Bed+-tree before,2,3232.19,14.91,522.86,20534,11681.6,1.34,2512,0
+imdb_movies_sample,100000,100,2,before,Bed-tree,3,10581.6,20405,369.75,49237.3,0,3.62,746,0
+imdb_movies_sample,100000,100,2,before,Bed+-tree before,3,6871.4,300,1030.27,40772,28789.1,3.62,2512,0
+imdb_movies_sample,100000,100,2,after,Bed-tree,1,945.966,1928.49,90.14,11545.3,0,1.03,746,0
+imdb_movies_sample,100000,100,2,after,Bed+-tree after,1,689.772,1.16,171.38,6517.2,2336.03,1.03,2512,0
+imdb_movies_sample,100000,100,2,after,Bed-tree,2,3602.03,8782.46,213.47,28182.7,0,1.34,746,0
+imdb_movies_sample,100000,100,2,after,Bed+-tree after,2,2217.2,14.91,522.86,20534,11681.6,1.34,2512,0
+imdb_movies_sample,100000,100,2,after,Bed-tree,3,6446.28,20405,369.75,49237.3,0,3.62,746,0
+imdb_movies_sample,100000,100,2,after,Bed+-tree after,3,5326.21,300,1030.27,40772,28789.1,3.62,2512,0
+imdb_movies_sample,100000,100,3,before,Bed-tree,1,2701.07,1928.49,90.14,11545.3,0,1.03,746,0
+imdb_movies_sample,100000,100,3,before,Bed+-tree before,1,884.833,1.16,171.38,6517.2,2336.03,1.03,2512,0
+imdb_movies_sample,100000,100,3,before,Bed-tree,2,4489.39,8782.46,213.47,28182.7,0,1.34,746,0
+imdb_movies_sample,100000,100,3,before,Bed+-tree before,2,3203.41,14.91,522.86,20534,11681.6,1.34,2512,0
+imdb_movies_sample,100000,100,3,before,Bed-tree,3,7984.05,20405,369.75,49237.3,0,3.62,746,0
+imdb_movies_sample,100000,100,3,before,Bed+-tree before,3,6857.54,300,1030.27,40772,28789.1,3.62,2512,0
+imdb_movies_sample,100000,100,3,after,Bed-tree,1,967.513,1928.49,90.14,11545.3,0,1.03,746,0
+imdb_movies_sample,100000,100,3,after,Bed+-tree after,1,1273.45,1.16,171.38,6517.2,2336.03,1.03,2512,0
+imdb_movies_sample,100000,100,3,after,Bed-tree,2,4823.7,8782.46,213.47,28182.7,0,1.34,746,0
+imdb_movies_sample,100000,100,3,after,Bed+-tree after,2,2142.14,14.91,522.86,20534,11681.6,1.34,2512,0
+imdb_movies_sample,100000,100,3,after,Bed-tree,3,7646.39,20405,369.75,49237.3,0,3.62,746,0
+imdb_movies_sample,100000,100,3,after,Bed+-tree after,3,5676.03,300,1030.27,40772,28789.1,3.62,2512,0
+imdb_actors_sample,100000,100,1,before,Bed-tree,1,2073.26,5369.2,118.7,19150.3,0,1,603,0
+imdb_actors_sample,100000,100,1,before,Bed+-tree before,1,1952.75,1.01,273.9,11087.7,6359.73,1,2393,0
+imdb_actors_sample,100000,100,1,before,Bed-tree,2,8081.27,28961.4,362.91,59910,0,1.04,603,0
+imdb_actors_sample,100000,100,1,before,Bed+-tree before,2,8362.29,2.94,1141.42,47453.8,36314.1,1.04,2393,0
+imdb_actors_sample,100000,100,1,before,Bed-tree,3,13944.1,49505.9,504.21,83502.1,0,1.2,603,0
+imdb_actors_sample,100000,100,1,before,Bed+-tree before,3,13849.5,83.94,1800.89,75134.7,64118.4,1.2,2393,0
+imdb_actors_sample,100000,100,1,after,Bed-tree,1,1840.33,5369.2,118.7,19150.3,0,1,603,0
+imdb_actors_sample,100000,100,1,after,Bed+-tree after,1,1253.69,1.01,273.9,11087.7,6359.73,1,2393,0
+imdb_actors_sample,100000,100,1,after,Bed-tree,2,7409.5,28961.4,362.91,59910,0,1.04,603,0
+imdb_actors_sample,100000,100,1,after,Bed+-tree after,2,6424.89,2.94,1141.42,47453.8,36314.1,1.04,2393,0
+imdb_actors_sample,100000,100,1,after,Bed-tree,3,15304,49505.9,504.21,83502.1,0,1.2,603,0
+imdb_actors_sample,100000,100,1,after,Bed+-tree after,3,11145.8,83.94,1800.89,75134.7,64118.4,1.2,2393,0
+imdb_actors_sample,100000,100,2,before,Bed-tree,1,2210.84,5369.2,118.7,19150.3,0,1,603,0
+imdb_actors_sample,100000,100,2,before,Bed+-tree before,1,1749.19,1.01,273.9,11087.7,6359.73,1,2393,0
+imdb_actors_sample,100000,100,2,before,Bed-tree,2,7193.46,28961.4,362.91,59910,0,1.04,603,0
+imdb_actors_sample,100000,100,2,before,Bed+-tree before,2,7986.93,2.94,1141.42,47453.8,36314.1,1.04,2393,0
+imdb_actors_sample,100000,100,2,before,Bed-tree,3,13507.1,49505.9,504.21,83502.1,0,1.2,603,0
+imdb_actors_sample,100000,100,2,before,Bed+-tree before,3,14045.4,83.94,1800.89,75134.7,64118.4,1.2,2393,0
+imdb_actors_sample,100000,100,2,after,Bed-tree,1,1847.28,5369.2,118.7,19150.3,0,1,603,0
+imdb_actors_sample,100000,100,2,after,Bed+-tree after,1,1304.87,1.01,273.9,11087.7,6359.73,1,2393,0
+imdb_actors_sample,100000,100,2,after,Bed-tree,2,7832,28961.4,362.91,59910,0,1.04,603,0
+imdb_actors_sample,100000,100,2,after,Bed+-tree after,2,6172.2,2.94,1141.42,47453.8,36314.1,1.04,2393,0
+imdb_actors_sample,100000,100,2,after,Bed-tree,3,14558.7,49505.9,504.21,83502.1,0,1.2,603,0
+imdb_actors_sample,100000,100,2,after,Bed+-tree after,3,10805.3,83.94,1800.89,75134.7,64118.4,1.2,2393,0
+imdb_actors_sample,100000,100,3,before,Bed-tree,1,1677.76,5369.2,118.7,19150.3,0,1,603,0
+imdb_actors_sample,100000,100,3,before,Bed+-tree before,1,2129.74,1.01,273.9,11087.7,6359.73,1,2393,0
+imdb_actors_sample,100000,100,3,before,Bed-tree,2,7481.96,28961.4,362.91,59910,0,1.04,603,0
+imdb_actors_sample,100000,100,3,before,Bed+-tree before,2,8550.37,2.94,1141.42,47453.8,36314.1,1.04,2393,0
+imdb_actors_sample,100000,100,3,before,Bed-tree,3,14531.5,49505.9,504.21,83502.1,0,1.2,603,0
+imdb_actors_sample,100000,100,3,before,Bed+-tree before,3,13052.1,83.94,1800.89,75134.7,64118.4,1.2,2393,0
+imdb_actors_sample,100000,100,3,after,Bed-tree,1,1734.11,5369.2,118.7,19150.3,0,1,603,0
+imdb_actors_sample,100000,100,3,after,Bed+-tree after,1,1545.22,1.01,273.9,11087.7,6359.73,1,2393,0
+imdb_actors_sample,100000,100,3,after,Bed-tree,2,6485.7,28961.4,362.91,59910,0,1.04,603,0
+imdb_actors_sample,100000,100,3,after,Bed+-tree after,2,5081.68,2.94,1141.42,47453.8,36314.1,1.04,2393,0
+imdb_actors_sample,100000,100,3,after,Bed-tree,3,14892.6,49505.9,504.21,83502.1,0,1.2,603,0
+imdb_actors_sample,100000,100,3,after,Bed+-tree after,3,10083.2,83.94,1800.89,75134.7,64118.4,1.2,2393,0
+uniprot_swissprot_sample,10000,100,1,before,Bed-tree,1,99.284,1.22,23.98,183.09,0,1,1118,0
+uniprot_swissprot_sample,10000,100,1,before,Bed+-tree before,1,106.554,1,23.31,151.76,6.14,1,1257,0
+uniprot_swissprot_sample,10000,100,1,before,Bed-tree,2,108.606,2.39,29.02,228.81,0,1,1118,0
+uniprot_swissprot_sample,10000,100,1,before,Bed+-tree before,2,142.766,1,29.03,197.84,7.69,1,1257,0
+uniprot_swissprot_sample,10000,100,1,before,Bed-tree,3,97.758,6.41,37.4,303.49,0,1,1118,0
+uniprot_swissprot_sample,10000,100,1,before,Bed+-tree before,3,159.145,1.03,37.91,267.52,9.24,1,1257,0
+uniprot_swissprot_sample,10000,100,1,after,Bed-tree,1,92.372,1.22,23.98,183.09,0,1,1118,0
+uniprot_swissprot_sample,10000,100,1,after,Bed+-tree after,1,105.168,1,23.31,151.76,6.14,1,1257,0
+uniprot_swissprot_sample,10000,100,1,after,Bed-tree,2,83.633,2.39,29.02,228.81,0,1,1118,0
+uniprot_swissprot_sample,10000,100,1,after,Bed+-tree after,2,111.204,1,29.03,197.84,7.69,1,1257,0
+uniprot_swissprot_sample,10000,100,1,after,Bed-tree,3,96.922,6.41,37.4,303.49,0,1,1118,0
+uniprot_swissprot_sample,10000,100,1,after,Bed+-tree after,3,113.878,1.03,37.91,267.52,9.24,1,1257,0
+uniprot_swissprot_sample,10000,100,2,before,Bed-tree,1,177.328,1.22,23.98,183.09,0,1,1118,0
+uniprot_swissprot_sample,10000,100,2,before,Bed+-tree before,1,252.978,1,23.31,151.76,6.14,1,1257,0
+uniprot_swissprot_sample,10000,100,2,before,Bed-tree,2,155.163,2.39,29.02,228.81,0,1,1118,0
+uniprot_swissprot_sample,10000,100,2,before,Bed+-tree before,2,250.156,1,29.03,197.84,7.69,1,1257,0
+uniprot_swissprot_sample,10000,100,2,before,Bed-tree,3,200.199,6.41,37.4,303.49,0,1,1118,0
+uniprot_swissprot_sample,10000,100,2,before,Bed+-tree before,3,318,1.03,37.91,267.52,9.24,1,1257,0
+uniprot_swissprot_sample,10000,100,2,after,Bed-tree,1,81.481,1.22,23.98,183.09,0,1,1118,0
+uniprot_swissprot_sample,10000,100,2,after,Bed+-tree after,1,103.756,1,23.31,151.76,6.14,1,1257,0
+uniprot_swissprot_sample,10000,100,2,after,Bed-tree,2,113.914,2.39,29.02,228.81,0,1,1118,0
+uniprot_swissprot_sample,10000,100,2,after,Bed+-tree after,2,144.634,1,29.03,197.84,7.69,1,1257,0
+uniprot_swissprot_sample,10000,100,2,after,Bed-tree,3,151.528,6.41,37.4,303.49,0,1,1118,0
+uniprot_swissprot_sample,10000,100,2,after,Bed+-tree after,3,138.613,1.03,37.91,267.52,9.24,1,1257,0
+uniprot_swissprot_sample,10000,100,3,before,Bed-tree,1,248.427,1.22,23.98,183.09,0,1,1118,0
+uniprot_swissprot_sample,10000,100,3,before,Bed+-tree before,1,273.132,1,23.31,151.76,6.14,1,1257,0
+uniprot_swissprot_sample,10000,100,3,before,Bed-tree,2,242.066,2.39,29.02,228.81,0,1,1118,0
+uniprot_swissprot_sample,10000,100,3,before,Bed+-tree before,2,285.539,1,29.03,197.84,7.69,1,1257,0
+uniprot_swissprot_sample,10000,100,3,before,Bed-tree,3,217.517,6.41,37.4,303.49,0,1,1118,0
+uniprot_swissprot_sample,10000,100,3,before,Bed+-tree before,3,301.65,1.03,37.91,267.52,9.24,1,1257,0
+uniprot_swissprot_sample,10000,100,3,after,Bed-tree,1,152.481,1.22,23.98,183.09,0,1,1118,0
+uniprot_swissprot_sample,10000,100,3,after,Bed+-tree after,1,180.035,1,23.31,151.76,6.14,1,1257,0
+uniprot_swissprot_sample,10000,100,3,after,Bed-tree,2,149.858,2.39,29.02,228.81,0,1,1118,0
+uniprot_swissprot_sample,10000,100,3,after,Bed+-tree after,2,186.986,1,29.03,197.84,7.69,1,1257,0
+uniprot_swissprot_sample,10000,100,3,after,Bed-tree,3,205.207,6.41,37.4,303.49,0,1,1118,0
+uniprot_swissprot_sample,10000,100,3,after,Bed+-tree after,3,203.838,1.03,37.91,267.52,9.24,1,1257,0
